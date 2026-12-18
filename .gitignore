@@ -1,0 +1,13 @@
+# Configuração local do editor/assistente (não faz parte do site)
+.claude/
+
+# Arquivos de sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Segredos: nunca enviar para o GitHub
+.env
+.env.*
+*.pem
+*.key

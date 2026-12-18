@@ -1,0 +1,18 @@
+# Cabeçalhos de segurança, lidos automaticamente pelo Cloudflare Pages.
+# Valem para todas as páginas do site (/*).
+#
+# Content-Security-Policy: só carrega o que vem do próprio site e as fontes do Google.
+#   Se um dia adicionar algo de fora (vídeo do YouTube, analytics...), libere o domínio nela.
+# X-Frame-Options: impede que outro site coloque o seu dentro de um quadro (iframe).
+# X-Content-Type-Options: impede o navegador de "adivinhar" o tipo de um arquivo.
+# Referrer-Policy: ao clicar num link externo, envia só o domínio, não o endereço completo.
+# Permissions-Policy: bloqueia recursos que o site não usa (câmera, microfone, localização...).
+# Strict-Transport-Security: sempre usar HTTPS neste domínio.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel Augusto</title>
+  <meta name="description" content="Portfólio do Gabriel Augusto: estudando para ser desenvolvedor.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="/" class="logo"><small>gabriel</small>augusto</a>
+  </header>
+
+  <main>
+    <!-- APRESENTAÇÃO -->
+    <section class="hero">
+      <div class="hero-foto">
+        <img class="foto" src="img/foto.jpg" alt="Foto do Gabriel Augusto">
+        <p class="oi">Olá! Meu nome é</p>
+        <h1>Gabriel Augusto</h1>
+        <p class="sub">estudante de programação 💻</p>
+      </div>
+
+      <div class="hero-texto">
+        <p>
+          Estudando
+          <span class="tag tag-azul">Desenvolvimento Web 🌐</span>,
+          para ser
+          <span class="tag tag-verde">Dev Back-end</span> e
+          <span class="tag tag-roxo">Engenheiro de IA 🤖</span>.
+        </p>
+        <p>
+          Hoje, estou à procura de
+          <span class="destaque">um estágio</span>
+          para que eu possa me aprofundar e crescer ainda mais na área 🚀
+        </p>
+        <p>
+          <span class="tag tag-amarelo">JavaScript</span> é o meu próximo passo 🎯
+        </p>
+        <a class="btn-linkedin" href="https://www.linkedin.com/in/gabrield031-dev/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          Me acompanhe no LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <!-- ESTUDOS -->
+    <section>
+      <h2>Como estou estudando</h2>
+      <p class="muted">Onde estou aprendendo programação.</p>
+      <div class="cards">
+        <a class="card" href="https://curso.dev/web" target="_blank" rel="noopener">
+          <strong class="com-icone"><img src="img/curso-dev.svg" alt="" width="28" height="28">curso.dev/web →</strong>
+          <span>Desenvolvimento web, do HTTP ao deploy.</span>
+        </a>
+        <a class="card" href="https://curso.dev/ia" target="_blank" rel="noopener">
+          <strong class="com-icone"><img src="img/curso-dev.svg" alt="" width="28" height="28">curso.dev/ia →</strong>
+          <span>Inteligência artificial aplicada.</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section>
+      <h2>Projetos</h2>
+      <p class="muted">O que já construí até aqui.</p>
+      <div class="cards">
+        <a class="card projeto" href="https://github.com/GabrielD031/eclyra-crm" target="_blank" rel="noopener">
+          <div class="print"><img src="img/eclyra.png" alt="Tela de pendências do Eclyra CRM"></div>
+          <strong>Eclyra CRM →</strong>
+          <span>CRM local para desktop: cadastro de clientes, pendências do dia, mudança de status e vendas concluídas.</span>
+          <span class="github">Código no GitHub</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section>
+      <h2>Meu roadmap de estudos</h2>
+      <p class="muted">O que estou estudando hoje.</p>
+      <div class="abas" id="abas" role="tablist" aria-label="Trilhas de estudo"></div>
+      <div class="moldura" id="roadmap"></div>
+    </section>
+
+    <!-- MINHA HISTÓRIA -->
+    <section>
+      <h2>Minha história</h2>
+      <p class="muted">Do estoque e da administração até a programação.</p>
+
+      <ol class="historia">
+        <li class="evento">
+          <span class="quando">dez 2021 – mar 2023</span>
+          <h3>Auxiliar de escritório <span class="onde">· Assprom</span></h3>
+          <p>Meu primeiro trabalho, em meio período, dando apoio às rotinas de um hospital.</p>
+          <ul>
+            <li>Separação e entrega de materiais e medicamentos aos setores.</li>
+            <li>Controle dos materiais e medicamentos usados por cada setor.</li>
+          </ul>
+        </li>
+
+        <li class="evento">
+          <span class="quando">mar 2023 – fev 2024</span>
+          <h3>Entregador <span class="onde">· Dipress Distribuidora</span></h3>
+          <ul>
+            <li>Planejamento de rotas de entrega por prioridade e demanda.</li>
+            <li>Inventário, recebimento de mercadorias e conferência de notas fiscais.</li>
+          </ul>
+        </li>
+
+        <li class="evento">
+          <span class="quando">fev 2024 – jan 2025</span>
+          <h3>Auxiliar de farmácia <span class="onde">· Hapvida NotreDame Intermédica</span></h3>
+          <p>Meu primeiro contato de verdade com sistemas: o SAP fazia parte do dia a dia.</p>
+          <ul>
+            <li>Entrada de notas fiscais e movimentação de materiais no SAP.</li>
+            <li>Inventário e investigação de divergências entre o estoque físico e o sistema.</li>
+            <li>Abastecimento e conferência dos carros de emergência.</li>
+          </ul>
+        </li>
+
+        <li class="evento">
+          <span class="quando">jan 2025 – hoje</span>
+          <h3>Auxiliar administrativo <span class="onde">· Prevent Engenharia e Montagens</span></h3>
+          <ul>
+            <li>Departamento pessoal: benefícios, controle de ponto e fechamento para o financeiro.</li>
+            <li>Gestão da frota, do estoque e das compras da empresa.</li>
+            <li>Resolução de pendências documentais em plataformas como BancoDoc, NGT, Deloitte e Tapfin.</li>
+          </ul>
+        </li>
+
+        <li class="evento atual">
+          <span class="quando">hoje</span>
+          <h3>Estudando programação 💻</h3>
+          <p>Já concluí HTTP, HTML e CSS e o JavaScript é o próximo passo.</p>
+        </li>
+
+        <li class="evento proximo">
+          <span class="quando">próximo capítulo</span>
+          <h3>Meu primeiro estágio na área 🚀</h3>
+          <p>Levar a organização e o cuidado com os detalhes que aprendi até aqui para o desenvolvimento.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Criado por Gabriel Augusto usando HTML, CSS e JavaScript.</p>
+    <p>© Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="roadmap.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
