@@ -20,6 +20,7 @@ Feito com **HTML, CSS e JavaScript puro**, sem framework, e hospedado no **Cloud
 | `style.css` | Visual do site |
 | `roadmap.js` | **Os dados do roadmap.** É aqui que marco as aulas concluídas |
 | `script.js` | Monta o roadmap na tela a partir do `roadmap.js` |
+| `404.html` e `404.js` | Página "não encontrada", mostrada pelo Cloudflare Pages em endereços que não existem |
 | `_headers` | Cabeçalhos de segurança lidos pelo Cloudflare Pages |
 | `img/` | Foto, print do projeto e ícones |
 
