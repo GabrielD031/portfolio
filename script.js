@@ -21,7 +21,7 @@ const completo = (aulas) => aulas.length > 0 && aulas.every((a) => a.feito);
 function situacao(mod, atual) {
   const aulas = aulasDe(mod);
   if (completo(aulas)) return { classe: "concluido", texto: "concluído ✓" };
-  if (atual) return { classe: "estudando", texto: "estudando agora" };
+  if (atual || mod.estudando) return { classe: "estudando", texto: "estudando agora" };
   if (mod.proximo) return { classe: "proximo", texto: "próximo passo 🎯" };
   if (!aulas.length) return { classe: "", texto: "em breve" };
   return { classe: "", texto: "a fazer" };

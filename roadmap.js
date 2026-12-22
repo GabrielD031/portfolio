@@ -198,7 +198,7 @@ const ROADMAP = [
           },
         ],
       },
-      { modulo: "JavaScript", cor: "#d4a106", proximo: true, grupos: [] },
+      { modulo: "JavaScript", cor: "#d4a106", estudando: true, grupos: [] },
     ],
   },
   {
